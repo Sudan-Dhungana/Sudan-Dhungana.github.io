@@ -1,12 +1,11 @@
 export const SITE = {
   name: 'Sudan Dhungana',
-  email: 'kathmandusudan@gmail.com',
+  email: 'sudandhungana.tech@gmail.com',
   github: 'https://github.com/Sudan-Dhungana',
   linkedin: 'https://www.linkedin.com/in/sudan-dhungana/',
   youtube: 'https://www.youtube.com/@DConnectZone',
 };
 
-// Keep these ids and colours in sync with css/themes.css and the pre-paint script in index.html.
 export const THEMES = [
   {
     id: 'glacier-slate',
