@@ -1,0 +1,116 @@
+
+@layer sections {
+  .kit {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.5rem, 3.5vw, 3.25rem);
+  }
+
+  .kit__group {
+    min-width: 0;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--line-strong);
+  }
+
+  .kit__head {
+    display: flex;
+    align-items: baseline;
+    gap: 0.7rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .kit__idx {
+    color: var(--accent-ink);
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+  }
+
+  .kit__head h3 {
+    font-size: clamp(1.25rem, 1.8vw, 1.55rem);
+    font-weight: 590;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+  }
+
+  .kit__list {
+    display: grid;
+  }
+
+  .kit__list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.1rem 0.9rem;
+    padding-block: 0.66rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .kit__name {
+    color: var(--text);
+    font-size: 0.99rem;
+    font-weight: 540;
+    letter-spacing: -0.015em;
+    line-height: 1.35;
+    transition: color var(--dur-fast) ease;
+  }
+
+  .kit__list li:hover .kit__name {
+    color: var(--accent-ink);
+  }
+
+  .kit__note {
+    color: var(--ink-3);
+    font-family: var(--font-mono);
+    font-size: 0.59rem;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+    text-align: right;
+  }
+
+  .kit__foot {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-top: clamp(2rem, 4vw, 3rem);
+    color: var(--ink-3);
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    font-style: italic;
+    line-height: 1.4;
+  }
+
+  .kit__foot span {
+    color: var(--accent-ink);
+    font-family: var(--font-sans);
+    font-style: normal;
+  }
+
+  @media (max-width: 940px) {
+    .kit {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .kit__group:last-child {
+      grid-column: 1 / -1;
+    }
+
+    .kit__group:last-child .kit__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 2rem;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .kit {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2rem;
+    }
+
+    .kit__group:last-child .kit__list {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}

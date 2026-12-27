@@ -1,0 +1,202 @@
+
+@layer themes {
+  :root {
+    --bg: #0E1714;
+    --surface: #172420;
+    --accent: #5FC79A;
+    --text: #E3EEE8;
+    --accent-ink: #5FC79A;
+    --on-accent: #0E1714;
+    color-scheme: dark;
+  }
+
+  [data-theme="glacier-slate"] {
+    --bg: #F2F6F9;
+    --surface: #E1EAF0;
+    --accent: #1F6F8B;
+    --text: #142A36;
+    --accent-ink: #1F6F8B;
+    --on-accent: #F2F6F9;
+    color-scheme: light;
+  }
+
+  [data-theme="midnight-pine"] {
+    --bg: #0E1714;
+    --surface: #172420;
+    --accent: #5FC79A;
+    --text: #E3EEE8;
+    --accent-ink: #5FC79A;
+    --on-accent: #0E1714;
+    color-scheme: dark;
+  }
+
+  [data-theme="monsoon-moss"] {
+    --bg: #F3F6EE;
+    --surface: #E4EBDA;
+    --accent: #386C2E;
+    --text: #1C2B1A;
+    --accent-ink: #386C2E;
+    --on-accent: #F3F6EE;
+    color-scheme: light;
+  }
+
+  [data-theme="volcanic-basalt"] {
+    --bg: #15171A;
+    --surface: #1F2328;
+    --accent: #F0915A;
+    --text: #E8EAED;
+    --accent-ink: #F0915A;
+    --on-accent: #15171A;
+    color-scheme: dark;
+  }
+
+  [data-theme="sahara-dune"] {
+    --bg: #FBF5EC;
+    --surface: #F2E6D3;
+    --accent: #A34A18;
+    --text: #2E2118;
+    --accent-ink: #A34A18;
+    --on-accent: #FBF5EC;
+    color-scheme: light;
+  }
+
+  [data-theme="deep-tide"] {
+    --bg: #0B1622;
+    --surface: #132434;
+    --accent: #4FB3D9;
+    --text: #E2EDF4;
+    --accent-ink: #4FB3D9;
+    --on-accent: #0B1622;
+    color-scheme: dark;
+  }
+
+  [data-theme="birch-paper"] {
+    --bg: #FAF8F2;
+    --surface: #EFEADC;
+    --accent: #7A5D0F;
+    --text: #23211B;
+    --accent-ink: #7A5D0F;
+    --on-accent: #FAF8F2;
+    color-scheme: light;
+  }
+
+  [data-theme="aurora-night"] {
+    --bg: #0D1020;
+    --surface: #171B31;
+    --accent: #A78BFA;
+    --text: #E8E9F5;
+    --accent-ink: #A78BFA;
+    --on-accent: #0D1020;
+    color-scheme: dark;
+  }
+
+  [data-theme="lavender-meadow"] {
+    --bg: #F8F6FC;
+    --surface: #ECE7F6;
+    --accent: #6D4FC2;
+    --text: #241E33;
+    --accent-ink: #6D4FC2;
+    --on-accent: #F8F6FC;
+    color-scheme: light;
+  }
+
+  [data-theme="fern-hollow"] {
+    --bg: #10160F;
+    --surface: #1A2317;
+    --accent: #A9D15E;
+    --text: #E6EDDF;
+    --accent-ink: #A9D15E;
+    --on-accent: #10160F;
+    color-scheme: dark;
+  }
+
+  [data-theme="coral-lagoon"] {
+    --bg: #FDF6F3;
+    --surface: #F6E6E0;
+    --accent: #B23A34;
+    --text: #2F1D1B;
+    --accent-ink: #B23A34;
+    --on-accent: #FDF6F3;
+    color-scheme: light;
+  }
+
+  [data-theme="peony-blush"] {
+    --bg: #FFF9F3;
+    --surface: #F9B0CB;
+    --accent: #C9587E;
+    --text: #5C1426;
+    --accent-ink: #7A2F49;
+    --on-accent: #20070E;
+    color-scheme: light;
+  }
+
+  [data-theme="garden-mint"] {
+    --bg: #EEFBF3;
+    --surface: #A8E6C1;
+    --accent: #3BAE73;
+    --text: #0E2F21;
+    --accent-ink: #1A6240;
+    --on-accent: #0B2A1C;
+    color-scheme: light;
+  }
+
+  [data-theme="summer-peach"] {
+    --bg: #FFF3E8;
+    --surface: #FFC79E;
+    --accent: #F08A4B;
+    --text: #6A2A10;
+    --accent-ink: #7A411F;
+    --on-accent: #2E1004;
+    color-scheme: light;
+  }
+
+  [data-theme="sunflower-gold"] {
+    --bg: #FFF7D6;
+    --surface: #FFD95A;
+    --accent: #E9AA08;
+    --text: #4F3303;
+    --accent-ink: #735100;
+    --on-accent: #4F3303;
+    color-scheme: light;
+  }
+
+  [data-theme="harvest-grape"] {
+    --bg: #F3E9F7;
+    --surface: #C6A5D6;
+    --accent: #6E3F8C;
+    --text: #2A1430;
+    --accent-ink: #502E69;
+    --on-accent: #F3E9F7;
+    color-scheme: light;
+  }
+
+  [data-theme="copper-oak"] {
+    --bg: #FFF1E2;
+    --surface: #F5B27A;
+    --accent: #B5541E;
+    --text: #3E1A06;
+    --accent-ink: #74320C;
+    --on-accent: #FFFFFF;
+    color-scheme: light;
+  }
+
+  [data-theme="misty-wheat"] {
+    --bg: #F7F1E6;
+    --surface: #E8DCA8;
+    --accent: #C9B158;
+    --text: #4A3C1A;
+    --accent-ink: #5F5120;
+    --on-accent: #4A3C1A;
+    color-scheme: light;
+  }
+
+  [data-theme="twilight-snow"] {
+    --bg: #EEF1FF;
+    --surface: #B7C2F2;
+    --accent: #4B58B8;
+    --text: #19163F;
+    --accent-ink: #374492;
+    --on-accent: #EEF1FF;
+    color-scheme: light;
+  }
+}

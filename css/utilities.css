@@ -1,0 +1,49 @@
+
+@layer utilities {
+  @media print {
+    .site-header,
+    .scroll-progress,
+    .cmd-trigger,
+    .palette-trigger,
+    .tts-demo,
+    dialog,
+    .toast,
+    .hero__backdrop,
+    .hero__hint,
+    .site-footer__actions {
+      display: none !important;
+    }
+
+    :root {
+      --bg: #ffffff;
+      --surface: #f3f3f3;
+      --accent: #1f6f8b;
+      --accent-ink: #1f6f8b;
+      --text: #111111;
+      --on-accent: #ffffff;
+    }
+
+    .reveal-ready [data-reveal],
+    .js .hero__copy > *,
+    .js .hero__visual {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+
+    .hero,
+    .section {
+      padding-block: 1.5rem;
+    }
+
+    .case {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    a[href^="http"]::after {
+      content: " (" attr(href) ")";
+      font-family: var(--font-mono);
+      font-size: 0.7em;
+      word-break: break-all;
+    }
+  }
+}

@@ -1,0 +1,204 @@
+
+@layer sections {
+  .contact-panel {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
+    gap: clamp(2rem, 5vw, 4.5rem);
+    overflow: hidden;
+    padding: clamp(1.75rem, 5vw, 4.5rem);
+    border-radius: clamp(1.5rem, 3vw, 2.6rem);
+    background-color: var(--accent);
+    color: var(--on-accent);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .contact-panel::before {
+    content: "SD";
+    position: absolute;
+    right: clamp(-1rem, 1vw, 2rem);
+    bottom: clamp(-6rem, -7vw, -3rem);
+    z-index: -1;
+    color: transparent;
+    font-family: var(--font-sans);
+    font-size: clamp(13rem, 30vw, 27rem);
+    font-weight: 800;
+    line-height: 0.72;
+    letter-spacing: -0.09em;
+    -webkit-text-stroke: 1.5px color-mix(in oklab, var(--on-accent) 20%, transparent);
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .contact-panel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image: radial-gradient(color-mix(in oklab, var(--on-accent) 24%, transparent) 1.1px, transparent 1.2px);
+    background-size: 18px 18px;
+    opacity: 0.5;
+    -webkit-mask-image: radial-gradient(42% 72% at 100% 0%, #000, transparent 72%);
+    mask-image: radial-gradient(42% 72% at 100% 0%, #000, transparent 72%);
+    pointer-events: none;
+  }
+
+  .contact-panel .kicker {
+    color: var(--on-accent);
+  }
+
+  .contact-panel .kicker__num {
+    color: var(--on-accent);
+  }
+
+  .contact-panel .kicker__line {
+    background-color: color-mix(in oklab, var(--on-accent) 42%, transparent);
+  }
+
+  .contact-panel__main {
+    min-width: 0;
+  }
+
+  .contact-panel__title {
+    max-width: 15ch;
+    margin-top: 1.1rem;
+    font-size: clamp(2.35rem, 5.2vw, 4.6rem);
+    font-weight: 620;
+    line-height: 0.94;
+    letter-spacing: -0.055em;
+  }
+
+  .contact-panel__title em {
+    font-weight: 400;
+    font-size: 1.06em;
+  }
+
+  .contact-panel__text {
+    max-width: 44ch;
+    margin-top: 1.15rem;
+    color: var(--on-accent);
+    font-size: clamp(1rem, 1.3vw, 1.1rem);
+    font-weight: 440;
+    line-height: 1.58;
+  }
+
+  .contact-panel__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-top: 1.65rem;
+  }
+
+  .contact-panel__actions .btn {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: left;
+  }
+
+  .contact-panel__side {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 1.1rem;
+    align-self: end;
+    min-width: 0;
+  }
+
+  .contact-panel__label {
+    color: var(--on-accent);
+    font-family: var(--font-mono);
+    font-size: 0.61rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    line-height: 1.5;
+    text-transform: uppercase;
+  }
+
+  .contact-links {
+    border-top: 1px solid color-mix(in oklab, var(--on-accent) 26%, transparent);
+  }
+
+  .contact-links li {
+    border-bottom: 1px solid color-mix(in oklab, var(--on-accent) 26%, transparent);
+  }
+
+  .contact-links a {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.15rem 0.9rem;
+    padding: 0.72rem 0.15rem;
+    color: var(--on-accent);
+    transition:
+      padding var(--dur) var(--ease-out),
+      background-color var(--dur-fast) ease;
+  }
+
+  .contact-links a > span:first-child {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 1rem;
+    font-weight: 570;
+    letter-spacing: -0.02em;
+  }
+
+  .contact-links a:hover {
+    padding-inline: 0.65rem;
+    background-color: color-mix(in oklab, var(--on-accent) 11%, transparent);
+  }
+
+  .contact-links__meta {
+    font-family: var(--font-mono);
+    font-size: 0.59rem;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+  }
+
+  .contact-panel__local {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--on-accent);
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
+    text-transform: uppercase;
+  }
+
+  .contact-panel__local time {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+  }
+
+  @media (max-width: 900px) {
+    .contact-panel {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contact-panel__side {
+      align-self: start;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .contact-panel__title {
+      font-size: clamp(1.85rem, 9vw, 2.5rem);
+    }
+
+    .contact-panel__actions {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .contact-panel__actions .btn {
+      justify-content: center;
+      text-align: center;
+    }
+  }
+}
