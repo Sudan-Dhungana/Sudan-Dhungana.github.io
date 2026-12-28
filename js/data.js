@@ -182,6 +182,52 @@ export const THEMES = [
 
 export const DEFAULT_THEME = 'midnight-pine';
 export const THEME_STORAGE_KEY = 'sd-palette';
+export const THEME_MODE = 'random';
+
+export function getRandomThemeId(opts = {}) {
+  let pool = THEMES;
+
+  if (opts.collection) {
+    const filtered = pool.filter((t) => t.collection === opts.collection);
+    if (filtered.length) pool = filtered;
+  }
+
+  if (opts.excludeId && pool.length > 1) {
+    const withoutCurrent = pool.filter((t) => t.id !== opts.excludeId);
+    if (withoutCurrent.length) pool = withoutCurrent;
+  }
+
+  const index = Math.floor(Math.random() * pool.length);
+  return pool[index]?.id ?? DEFAULT_THEME;
+}
+
+export function resolveInitialTheme({ avoidLast = false } = {}) {
+  if (THEME_MODE === 'random') {
+    let lastId;
+    if (avoidLast) {
+      try {
+        lastId = localStorage.getItem(THEME_STORAGE_KEY) ?? undefined;
+      } catch {}
+    }
+
+    const nextId = getRandomThemeId({ excludeId: lastId });
+
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, nextId);
+    } catch {}
+
+    return nextId;
+  }
+
+  try {
+    const saved = localStorage.getItem(THEME_STORAGE_KEY);
+    if (saved && THEMES.some((t) => t.id === saved)) {
+      return saved;
+    }
+  } catch {}
+
+  return DEFAULT_THEME;
+}
 
 export const PROJECTS = {
   'notification-reader': {
